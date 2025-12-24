@@ -1,0 +1,19 @@
+{
+  "name": "playwright101-lambdatest-assignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test --config=./playwright.config.ts",
+    "test:local": "npx playwright test --config=./playwright.config.ts --project=local"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.15.17",
+    "dotenv": "^16.5.0",
+    "playwright": "^1.57.0"
+  }
+}
